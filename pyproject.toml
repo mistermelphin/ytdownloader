@@ -1,0 +1,25 @@
+[project]
+name = "ytdownloader"
+version = "0.1.0"
+description = "CLI utility for downloading YouTube videos in MP4 format"
+readme = "README.md"
+authors = [
+    { name = "mistermelphin", email = "mrmelphin@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.1",
+    "yt-dlp>=2026.2.4",
+]
+
+[project.scripts]
+ytdownloader = "ytdownloader.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
