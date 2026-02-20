@@ -111,3 +111,7 @@ def _run(url: str, output_dir: str | None) -> None:
     else:
         click.echo(f"\n  Загрузка завершена: {os.path.basename(output_path)}")
         click.echo(f"  Путь: {os.path.abspath(output_path)}")
+
+
+if __name__ == "__main__":
+    main()
